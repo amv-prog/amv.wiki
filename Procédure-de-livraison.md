@@ -5,3 +5,4 @@
 * Créer le tag : `git tag -a v0.0.2 -m "v0.0.2"`
 * Push le tag : `git push origin v0.0.2`
 * Merger develop sur master : `git checkout master` `git merge develop`
+* git push master
